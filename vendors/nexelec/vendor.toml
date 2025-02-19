@@ -1,0 +1,8 @@
+[vendor]
+name = "Nexelec"
+id = 0
+ouis = []
+devices = []
+
+[vendor.metadata]
+homepage = ""

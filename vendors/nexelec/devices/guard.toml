@@ -1,0 +1,7 @@
+[device]
+name = "GUARD"
+description = "Smoke detector"
+firmware = []
+
+[device.metadata]
+documentation_url = "https://support.nexelec.fr/en/support/solutions/folders/80000706019"
