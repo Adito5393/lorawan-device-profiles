@@ -1,0 +1,6 @@
+[device]
+name = "X10i Optical Smoke Alarm"
+description = "The smoke detectors send codes via the LoRa interface for test button, alarm, low battery, technical error and possible disassembly, plus 12 temperature and humidity values from the past 24h."
+firmware = []
+
+[device.metadata]

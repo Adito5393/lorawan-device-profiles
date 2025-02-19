@@ -1,0 +1,150 @@
+[
+  {
+    "name": "Test decode payload with humidity data only (220708e6051098920162030a0128)",
+    "input": {
+      "bytes": [
+        34,
+        7,
+        8,
+        230,
+        5,
+        16,
+        152,
+        146,
+        1,
+        98,
+        3,
+        10,
+        1,
+        40
+      ]
+    },
+    "expected": {
+      "data": {
+        "metadata": {
+          "uptime": 742,
+          "magicNo": 18712
+        },
+        "humidityHistory": {
+          "humidity": [
+            40
+          ]
+        }
+      }
+    }
+  },
+  {
+    "name": "Test decode payload with bracketOpenEvent (220708891c109892013a0308891c)",
+    "input": {
+      "bytes": [
+        34,
+        7,
+        8,
+        137,
+        28,
+        16,
+        152,
+        146,
+        1,
+        58,
+        3,
+        8,
+        137,
+        28
+      ]
+    },
+    "expected": {
+      "data": {
+        "metadata": {
+          "uptime": 3593,
+          "magicNo": 18712
+        },
+        "bracketOpenEvent": {
+          "timestamp": 3593
+        }
+      }
+    }
+  },
+  {
+    "name": "Test decode payload with heartbeat (0a0b08c91c1010182d20b8ac01220708fb02109892012a040a02ed018201130a0444302e321207323032342e303818002000)",
+    "input": {
+      "bytes": [
+        10,
+        11,
+        8,
+        201,
+        28,
+        16,
+        16,
+        24,
+        45,
+        32,
+        184,
+        172,
+        1,
+        34,
+        7,
+        8,
+        251,
+        2,
+        16,
+        152,
+        146,
+        1,
+        42,
+        4,
+        10,
+        2,
+        237,
+        1,
+        130,
+        1,
+        19,
+        10,
+        4,
+        68,
+        48,
+        46,
+        50,
+        18,
+        7,
+        50,
+        48,
+        50,
+        52,
+        46,
+        48,
+        56,
+        24,
+        0,
+        32,
+        0
+      ]
+    },
+    "expected": {
+      "data": {
+        "heartbeat": {
+          "batteryVoltage": 3657,
+          "txPower": 16,
+          "downlinkRssi": 45,
+          "temperature": 22072
+        },
+        "metadata": {
+          "uptime": 379,
+          "magicNo": 18712
+        },
+        "temperatureHistory": {
+          "temperature": [
+            237
+          ]
+        },
+        "announcement": {
+          "hardwareVersion": "D0.2",
+          "softwareVersion": "2024.08",
+          "resetReason": "SOFTWARE",
+          "configurationVersion": 0
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,8 @@
+[vendor]
+name = "Deltronic"
+id = 0
+ouis = []
+devices = []
+
+[vendor.metadata]
+homepage = "https://deltronic.se/lorawandetails/"
