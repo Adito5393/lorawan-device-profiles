@@ -1,5 +1,163 @@
 [
   {
+    "name": "Test decode payload with unknownSmokeSensorEvent (CgsI2xwQAhhDII+sARILCGEQlfyyARgBIBQiCQj4nbgBEJiSASoaChjcAdABxQG6AboBvAG+AcABwgHJAdoB3AEyCQj3nbgBEAEYFmIOCgweICIgICAgHx0bGhs=)",
+    "input": {
+      "bytes": [
+        10,
+        11,
+        8,
+        219,
+        28,
+        16,
+        2,
+        24,
+        67,
+        32,
+        143,
+        172,
+        1,
+        18,
+        11,
+        8,
+        97,
+        16,
+        149,
+        252,
+        178,
+        1,
+        24,
+        1,
+        32,
+        20,
+        34,
+        9,
+        8,
+        248,
+        157,
+        184,
+        1,
+        16,
+        152,
+        146,
+        1,
+        42,
+        26,
+        10,
+        24,
+        220,
+        1,
+        208,
+        1,
+        197,
+        1,
+        186,
+        1,
+        186,
+        1,
+        188,
+        1,
+        190,
+        1,
+        192,
+        1,
+        194,
+        1,
+        201,
+        1,
+        218,
+        1,
+        220,
+        1,
+        50,
+        9,
+        8,
+        247,
+        157,
+        184,
+        1,
+        16,
+        1,
+        24,
+        22,
+        98,
+        14,
+        10,
+        12,
+        30,
+        32,
+        34,
+        32,
+        32,
+        32,
+        32,
+        31,
+        29,
+        27,
+        26,
+        27
+      ]
+    },
+    "expected": {
+      "data": {
+        "smokeSensorEvent": [
+          {
+            "counter": 1,
+            "temperature": 20,
+            "frameId": 97,
+            "timestamp": 2932245
+          }
+        ],
+        "humidityHistory": {
+          "humidity": [
+            30,
+            32,
+            34,
+            32,
+            32,
+            32,
+            32,
+            31,
+            29,
+            27,
+            26,
+            27
+          ]
+        },
+        "metadata": {
+          "uptime": 3018488,
+          "magicNo": 18712
+        },
+        "unknownSmokeSensorEvent": {
+          "temperature": 22,
+          "timestamp": 3018487,
+          "counter": 1
+        },
+        "temperatureHistory": {
+          "temperature": [
+            220,
+            208,
+            197,
+            186,
+            186,
+            188,
+            190,
+            192,
+            194,
+            201,
+            218,
+            220
+          ]
+        },
+        "heartbeat": {
+          "temperature": 22031,
+          "downlinkRssi": 67,
+          "txPower": 2,
+          "batteryVoltage": 3675
+        }
+      }
+    }
+  },
+  {
     "name": "Test decode payload with humidity data only (220708e6051098920162030a0128)",
     "input": {
       "bytes": [
