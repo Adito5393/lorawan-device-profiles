@@ -1,0 +1,28 @@
+[device]
+id = "d3fa42cf-635e-4638-8c87-c62b45813cf3"
+name = "Milesight EM300-MCS"
+description = "Magnetic Contact Switch"
+
+[[device.firmware]]
+version = "1.22"
+profiles = [
+    "AS923-1_0_3.toml",
+    "AU915-1_0_3.toml",
+    "EU868-1_0_3.toml",
+    "US915-1_0_3.toml",
+]
+codec = "em300-mcs.js"
+
+[[device.firmware]]
+version = "1.8"
+profiles = [
+    "AS923-1_0_3.toml",
+    "AU915-1_0_3.toml",
+    "US915-1_0_3.toml",
+    "EU868-1_0_3.toml",
+]
+codec = "em300-mcs.js"
+
+[device.metadata]
+product_url = "https://www.milesight.com/iot/product/lorawan-sensor/em300-mcs"
+documentation_url = "https://www.milesight.com/iot/product/lorawan-sensor/em300-mcs"

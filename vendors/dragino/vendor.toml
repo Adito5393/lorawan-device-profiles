@@ -1,0 +1,16 @@
+[vendor]
+id = "37c2b72b-2d83-4768-9aab-f5b681b363f9"
+name = "Dragino"
+vendor_id = 676
+ouis = ["a84041"]
+devices = [
+    "lt-22222-l.toml",
+    "lwl02.toml",
+    "lds02.toml",
+    "ldds75.toml",
+    "lht65n.toml",
+    "t68dl.toml",
+]
+
+[vendor.metadata]
+homepage = "https://dragino.com/"

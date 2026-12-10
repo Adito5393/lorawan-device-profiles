@@ -1,7 +1,7 @@
 import type { ReactElement } from "react";
 import React, { useState } from "react";
-import type { RouterProps } from "react-router-dom";
-import { Router, Routes, Route } from "react-router-dom";
+import type { RouterProps } from "react-router";
+import { Router, Routes, Route } from "react-router";
 
 import { Layout, Typography } from "antd";
 
@@ -41,7 +41,9 @@ function App() {
     <Layout style={{ minHeight: "100vh" }}>
       <CustomRouter history={history}>
         <Layout.Header className="layout-header">
-          <Typography.Title level={3} style={{ marginTop: "12px" }}>LoRaWAN<sup>&reg;</sup> Device Profiles Editor</Typography.Title>
+          <Typography.Title level={3} style={{ marginTop: "12px" }}>
+            ChirpStack Device Profiles Editor
+          </Typography.Title>
         </Layout.Header>
         <Layout className="layout">
           <Layout.Sider width="300" theme="light" className="layout-menu">

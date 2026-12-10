@@ -1,0 +1,18 @@
+[device]
+id = "669899f3-c9fc-49a8-9266-7c6f57aa025a"
+name = "Milesight EM320-TH"
+description = "Temperature & Humidity Sensor"
+
+[[device.firmware]]
+version = "1.4"
+profiles = [
+    "AS923-1_0_3.toml",
+    "AU915-1_0_3.toml",
+    "EU868-1_0_3.toml",
+    "US915-1_0_3.toml",
+]
+codec = "em320-th.js"
+
+[device.metadata]
+product_url = "https://www.milesight.com/iot/product/lorawan-sensor/em320-th"
+documentation_url = "https://www.milesight.com/iot/product/lorawan-sensor/em320-th"

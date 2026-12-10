@@ -1,12 +1,14 @@
-{ pkgs ? import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/nixos-24.05.tar.gz") {} }:
+{ pkgs ? import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/nixos-26.05.tar.gz") {} }:
 
 pkgs.mkShell {
   buildInputs = [
     pkgs.rustup
     pkgs.protobuf
     pkgs.nodejs
-    pkgs.yarn
+    pkgs.pnpm
     pkgs.protoc-gen-grpc-web
   ];
+  shellHook = ''
+    export PATH=$PATH:~/.cargo/bin
+  '';
 }
-

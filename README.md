@@ -1,23 +1,25 @@
-# LoRaWAN(R) device-profiles
+# ChirpStack device-profiles
 
-This repository contains device-profiles for LoRaWAN devices grouped by
+This repository contains ChirpStack device-profiles for LoRaWAN devices grouped by
 vendor. A device-profile contains important information about the capabilities
 of the device. For example which LoRaWAN mac-version has been implemented,
 which regions are supported, if the device supports Class-B or Class-C, etc...
 The aim is to build a complete list of LoRaWAN device-profiles that then can
 be imported by ChirpStack or potentially any other LNS.
 
-## Why not use the TTN lorawan-devices repository?
+## Importing into ChirpStack
 
-Unfortuantely the [https://github.com/thethingsnetwork/lorawan-devices](https://github.com/thethingsnetwork/lorawan-devices)
-repository can no longer be used as a whole. The open-source license has been
-removed and users are not allowed to _extract and/or reuse the Device Repositoryas
-as a whole or a substantial part of its content_.
-This prevents ChirpStack users (and other LNS providers) from importing this
-repository into their database.
+Example command:
 
-The goal of this repository is to provide an open-source database of LoRaWAN
-device-profiles that can be freely imported.
+```bash
+# Clone the chirpstack-device-profiles repository.
+git clone https://github.com/chirpstack/chirpstack-device-profiles.git
+
+# Execute the import command.
+chirpstack -c /etc/chirpstack import-device-profiles -d /path/to/chirpstack-device-profiles
+```
+
+See also: [Device profiles documentation](https://www.chirpstack.io/docs/chirpstack/use/device-profiles.html)
 
 ## Adding a new device-profile
 
@@ -29,7 +31,7 @@ device-profiles that can be freely imported.
 ### Starting the web-interface
 
 * Please make sure that you have Docker Compose installed.
-* In the root of this repository, execute `docker compose up`.
+* In the root of this repository, execute `make serve`.
 * Once `Starting server, bind: 0.0.0.0:8090` appears, open the web-interface in your browser by navigating to [http://localhost:8090](http://localhost:8090).
 
 ### Add Vendor(s)
@@ -58,13 +60,6 @@ device-profiles that can be freely imported.
 * Click the _Add device_ menu entry.
 * Fill in the form and add at least one firmware version by clicking the _Add firmware version_ button.
     * For each firmware version you can select one or multiple profiles and optionally a codec.
-
-### Update vendor
-
-* Select a vendor in the left menu (if no vendor is selected).
-* Click _Update vendor_ in the left menu.
-* Update the vendor by selecting the devices that you added in the previous step.
-* Click _Submit_.
 
 ### Create pull-request
 
